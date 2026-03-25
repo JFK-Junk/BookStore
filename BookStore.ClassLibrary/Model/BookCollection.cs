@@ -2,10 +2,16 @@
 
 public class BookCollection : IBookCollection
 {
-    public int Count => throw new NotImplementedException();
+    List<Book> _books = new List<Book>();
 
-    void IBookCollection.Add(Book validBook)
+    public int Count => _books.Count;
+
+    void IBookCollection.Add(Book book)
     {
-        throw new NotImplementedException();
+
+        _books.Add(book);
     }
+
+    IEnumerable<Book> Books() => new List<Book>(_books);
+
 }

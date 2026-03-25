@@ -4,5 +4,5 @@ public interface IBookCollection
 {
     int Count { get; }
 
-    public void Add(Book validBook);
+    void Add(Book book);
 }
